@@ -1,7 +1,6 @@
-
-/* ==============================
-   1. Colors & Global Settings
-================================= */
+/* =========================================
+   1. COLORS & GLOBAL SETTINGS
+========================================= */
 
 :root {
     --olive: #737C5B;
@@ -35,7 +34,7 @@ html {
 
 
 body {
-    background: var(--off-white);
+    background-color: var(--off-white);
     color: var(--charcoal);
     font-family: var(--sans);
     line-height: 1.7;
@@ -45,6 +44,11 @@ body {
 a {
     color: inherit;
     text-decoration: none;
+}
+
+
+button {
+    font-family: inherit;
 }
 
 
@@ -59,13 +63,15 @@ a {
 }
 
 
-/* ==============================
-   2. Navigation Bar
-================================= */
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
 
 .site-header {
     height: 75px;
+
     background: rgba(255, 255, 255, 0.96);
+
     border-bottom: 1px solid var(--line);
 
     position: sticky;
@@ -87,7 +93,9 @@ a {
 
 .brand {
     color: #596347;
+
     font: 700 30px/1 var(--serif);
+
     letter-spacing: -0.8px;
 }
 
@@ -95,6 +103,7 @@ a {
 .nav-links {
     display: flex;
     align-items: center;
+
     gap: 34px;
 
     list-style: none;
@@ -103,6 +112,7 @@ a {
 
 .nav-link {
     color: var(--muted);
+
     font-size: 15px;
     font-weight: 700;
 
@@ -116,28 +126,33 @@ a {
 }
 
 
-/* Mobile Menu Button */
+/* Mobile Menu */
 
 .menu-toggle {
     display: none;
+
     border: 0;
     background: transparent;
+
     cursor: pointer;
 }
 
 
 .menu-toggle span {
     display: block;
+
     width: 25px;
     height: 2px;
+
     background: var(--charcoal);
+
     margin: 5px;
 }
 
 
-/* ==============================
-   3. Home / Hero Section
-================================= */
+/* =========================================
+   3. HOME / HERO SECTION
+========================================= */
 
 .hero {
     min-height: 705px;
@@ -225,6 +240,7 @@ a {
 .contact-actions {
     display: flex;
     flex-wrap: wrap;
+
     gap: 16px;
 
     margin-top: 38px;
@@ -239,6 +255,7 @@ a {
     display: inline-flex;
     justify-content: center;
     align-items: center;
+
     gap: 8px;
 
     padding: 0 29px;
@@ -262,6 +279,7 @@ a {
 .btn-primary {
     background: var(--olive);
     color: var(--white);
+
     border: 1px solid var(--olive);
 }
 
@@ -273,6 +291,7 @@ a {
 
 .btn-outline {
     border: 1px solid var(--olive);
+
     color: #46503A;
     background: transparent;
 }
@@ -283,9 +302,9 @@ a {
 }
 
 
-/* ==============================
-   4. Section Headings
-================================= */
+/* =========================================
+   4. SECTION HEADINGS
+========================================= */
 
 .section-heading h2 {
     font: 600 clamp(42px, 4vw, 60px)/1.2 var(--serif);
@@ -305,51 +324,103 @@ a {
 }
 
 
-/* ==============================
-   5. About Section
-================================= */
+/* =========================================
+   5. ABOUT SECTION
+========================================= */
+
+.about-section {
+    background: var(--off-white);
+}
+
 
 .about-layout {
     display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
+
+    grid-template-columns: 260px minmax(0, 1fr);
 
     gap: 75px;
+
     align-items: start;
 
     margin-top: 38px;
 }
 
 
+/* Profile Image */
+
+.profile-image {
+    width: 225px;
+    height: 260px;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    border: 1px solid #E0E4D7;
+
+    background: var(--sage);
+
+    margin-top: 5px;
+}
+
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center top;
+}
+
+
+/* About Content */
+
+.about-content {
+    width: 100%;
+    min-width: 0;
+}
+
+
+.about-title {
+    font-family: var(--sans);
+
+    font-size: 27px;
+    font-weight: 700;
+
+    color: var(--charcoal);
+
+    margin-bottom: 23px;
+}
+
+
 .about-copy {
-    max-width: 720px;
+    max-width: 850px;
 
     color: var(--muted);
+
     font-size: 16px;
+    line-height: 1.85;
 }
 
 
 .about-copy p + p {
-    margin-top: 19px;
+    margin-top: 17px;
 }
 
 
-.about-copy .lead {
-    color: var(--charcoal);
-
-    font-size: 21px;
-    line-height: 1.7;
-}
-
-
-/* Academic Background Card */
+/* Academic Background */
 
 .academic-card {
-    background: #FFFFFF;
+    margin-top: 30px;
+
+    background: var(--white);
 
     border: 1px solid var(--line);
     border-radius: 10px;
 
-    padding: 29px;
+    padding: 25px;
 
     box-shadow: 0 12px 35px rgba(41, 45, 38, 0.035);
 }
@@ -366,6 +437,7 @@ a {
 
 .academic-row {
     display: grid;
+
     grid-template-columns: 115px 1fr;
 
     gap: 15px;
@@ -385,13 +457,14 @@ a {
 
 .academic-row strong {
     color: var(--charcoal);
+
     font-weight: 600;
 }
 
 
-/* ==============================
-   6. Skills Section
-================================= */
+/* =========================================
+   6. SKILLS SECTION
+========================================= */
 
 .section-tint {
     background: #F2F3EE;
@@ -400,6 +473,7 @@ a {
 
 .skills-grid {
     display: grid;
+
     grid-template-columns: repeat(3, 1fr);
 
     gap: 18px;
@@ -416,7 +490,7 @@ a {
     border: 1px solid var(--line);
     border-radius: 9px;
 
-    background: #FFFFFF;
+    background: var(--white);
 
     transition:
         transform 0.25s,
@@ -433,8 +507,7 @@ a {
 }
 
 
-.skill-number,
-.training-card > span {
+.skill-number {
     color: var(--olive);
 
     font-size: 12px;
@@ -459,12 +532,13 @@ a {
 }
 
 
-/* ==============================
-   7. Projects Section
-================================= */
+/* =========================================
+   7. PROJECTS SECTION
+========================================= */
 
 .projects-grid {
     display: grid;
+
     grid-template-columns: repeat(2, 1fr);
 
     gap: 20px;
@@ -477,7 +551,8 @@ a {
     padding: 31px;
 
     border: 1px solid var(--line);
-    background: #FFFFFF;
+
+    background: var(--white);
 
     border-radius: 9px;
 
@@ -514,6 +589,7 @@ a {
 
 .project-link {
     display: inline-flex;
+
     gap: 9px;
 
     margin-top: 23px;
@@ -530,6 +606,7 @@ a {
 
 .project-link span {
     color: var(--olive);
+
     transition: transform 0.2s;
 }
 
@@ -539,12 +616,13 @@ a {
 }
 
 
-/* ==============================
-   8. Training Section
-================================= */
+/* =========================================
+   8. TRAINING SECTION
+========================================= */
 
 .training-grid {
     display: grid;
+
     grid-template-columns: repeat(2, 1fr);
 
     gap: 15px;
@@ -555,16 +633,19 @@ a {
 
 .training-card {
     display: flex;
+
     gap: 22px;
+
     align-items: flex-start;
 
     min-height: 125px;
 
     padding: 25px;
 
-    background: #FFFFFF;
+    background: var(--white);
 
     border: 1px solid var(--line);
+
     border-radius: 8px;
 
     transition:
@@ -573,24 +654,36 @@ a {
 }
 
 
+.training-card > span {
+    color: var(--olive);
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+
 .training-card h3 {
     font: 600 20px/1.4 var(--serif);
+
     margin: 0 0 6px;
 }
 
 
 .training-card p {
     color: var(--muted);
+
     font-size: 13px;
 }
 
 
-/* ==============================
-   9. Contact Section
-================================= */
+/* =========================================
+   9. CONTACT SECTION
+========================================= */
 
 .contact-section {
-    background: #EDEFE7;
+    background: var(--sage);
+
     text-align: center;
 }
 
@@ -629,12 +722,12 @@ a {
 }
 
 
-/* ==============================
-   10. Footer
-================================= */
+/* =========================================
+   10. FOOTER
+========================================= */
 
 .site-footer {
-    background: #FFFFFF;
+    background: var(--white);
 
     border-top: 1px solid var(--line);
 
@@ -644,6 +737,7 @@ a {
 
 .footer-inner {
     display: flex;
+
     align-items: center;
     justify-content: space-between;
 
@@ -654,6 +748,7 @@ a {
 .footer-inner p,
 .footer-inner > span {
     color: var(--muted);
+
     font-size: 12px;
 }
 
@@ -663,9 +758,9 @@ a {
 }
 
 
-/* ==============================
-   11. Back To Top Button
-================================= */
+/* =========================================
+   11. BACK TO TOP BUTTON
+========================================= */
 
 .back-to-top {
     position: fixed;
@@ -680,7 +775,7 @@ a {
     border-radius: 50%;
 
     background: var(--olive);
-    color: #FFFFFF;
+    color: var(--white);
 
     font-size: 22px;
 
@@ -705,9 +800,9 @@ a {
 }
 
 
-/* ==============================
-   12. Tablet Responsive
-================================= */
+/* =========================================
+   12. TABLET RESPONSIVE
+========================================= */
 
 @media (max-width: 850px) {
 
@@ -720,7 +815,14 @@ a {
     }
 
     .about-layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+
         gap: 35px;
+    }
+
+    .profile-image {
+        width: 200px;
+        height: 235px;
     }
 
     .skills-grid {
@@ -730,9 +832,9 @@ a {
 }
 
 
-/* ==============================
-   13. Mobile Responsive
-================================= */
+/* =========================================
+   13. MOBILE RESPONSIVE
+========================================= */
 
 @media (max-width: 650px) {
 
@@ -752,6 +854,7 @@ a {
         right: 0;
 
         display: none;
+
         flex-direction: column;
         align-items: stretch;
 
@@ -759,7 +862,7 @@ a {
 
         padding: 10px 22px 18px;
 
-        background: #FFFFFF;
+        background: var(--white);
 
         border-bottom: 1px solid var(--line);
     }
@@ -770,16 +873,19 @@ a {
 
     .nav-links li a {
         display: block;
+
         padding: 12px 0;
     }
 
     .hero {
         min-height: 650px;
+
         padding: 85px 0;
     }
 
     .hero h1 {
         letter-spacing: -2px;
+
         font-size: clamp(49px, 13vw, 68px);
     }
 
@@ -793,6 +899,7 @@ a {
 
     .btn {
         min-height: 54px;
+
         padding: 0 19px;
     }
 
@@ -802,7 +909,19 @@ a {
 
     .about-layout {
         grid-template-columns: 1fr;
+
         gap: 28px;
+    }
+
+    .profile-image {
+        width: 190px;
+        height: 220px;
+
+        margin: 0 auto;
+    }
+
+    .about-title {
+        font-size: 24px;
     }
 
     .skills-grid,
@@ -825,15 +944,16 @@ a {
 
     .footer-inner p {
         order: 3;
+
         width: 100%;
     }
 
 }
 
 
-/* ==============================
-   14. Reduced Motion
-================================= */
+/* =========================================
+   14. REDUCED MOTION
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
