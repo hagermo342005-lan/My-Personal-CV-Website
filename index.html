@@ -4,645 +4,507 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hager ElKhamy - Cybersecurity Student Portfolio">
-    <title>Hager ElKhamy | Cybersecurity Portfolio</title>
+    <meta name="description" content="Hager Mohamed - Cybersecurity and Digital Forensics Portfolio">
 
-    <link rel="stylesheet" href="style.css">
+    <title>Hager Mohamed | Cybersecurity Portfolio</title>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header class="header">
+    <!-- Navbar -->
+    <header class="site-header">
         <nav class="navbar container">
-            <a href="#home" class="logo">HAGER<span>.</span></a>
 
-            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
-                <i class="fas fa-bars"></i>
+            <a href="#home" class="brand">HM.</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
             </button>
 
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#training" class="nav-link">Training</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
+
         </nav>
     </header>
 
+
     <main>
 
-        <!-- Hero Section -->
-        <section class="hero" id="home">
+        <!-- Home Section -->
+        <section class="hero section" id="home">
+
             <div class="container hero-content">
 
-                <div class="hero-text">
-                    <p class="intro">HELLO, I'M</p>
+                <span class="eyebrow">Cybersecurity Portfolio</span>
 
-                    <h1>HAGER <span>ELKHAMY</span></h1>
+                <h1>
+                    Hello, I'm <span>Hager.</span>
+                </h1>
 
-                    <h2>Final-Year Cybersecurity Student</h2>
+                <h2 class="hero-subtitle">
+                    Cybersecurity Student
+                    <span class="separator">|</span>
+                    Digital Forensics
+                </h2>
 
-                    <p class="hero-description">
-                        Cybersecurity student at the Faculty of Artificial Intelligence,
-                        Egyptian Russian University. Passionate about Cybersecurity,
-                        Network Security, Digital Forensics, and Information Technology.
-                    </p>
+                <p class="hero-description">
+                    Exploring digital evidence, investigating security incidents,
+                    and building practical technical skills through academic projects,
+                    hands-on exercises, and continuous learning.
+                </p>
 
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">
-                            Explore My Work
-                        </a>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Projects
+                    </a>
 
-                        <a href="#contact" class="btn btn-outline">
-                            Contact Me
-                        </a>
-                    </div>
-
-                    <div class="social-links">
-                        <a href="https://github.com/hagermo342005-lan"
-                           target="_blank" rel="noopener noreferrer"
-                           aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-
-                        <a href="mailto:hagermo342005@gmail.com"
-                           aria-label="Email">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="hero-visual">
-                    <div class="profile-card">
-                        <div class="profile-icon">
-                            <i class="fas fa-shield-halved"></i>
-                        </div>
-
-                        <h3>CYBERSECURITY</h3>
-                        <p>Protecting Systems. Securing Networks.</p>
-
-                        <div class="profile-tags">
-                            <span>Network Security</span>
-                            <span>Digital Forensics</span>
-                            <span>Web Security</span>
-                        </div>
-                    </div>
-
-                    <div class="circle circle-one"></div>
-                    <div class="circle circle-two"></div>
+                    <a href="#contact" class="btn btn-outline">
+                        Get In Touch
+                    </a>
                 </div>
 
             </div>
+
         </section>
+
 
         <!-- About Section -->
-        <section class="section" id="about">
+        <section class="section about-section" id="about">
+
             <div class="container">
+
                 <div class="section-heading">
-                    <p class="section-subtitle">GET TO KNOW ME</p>
-                    <h2>About <span>Me</span></h2>
+                    <span class="eyebrow">About Me</span>
+
+                    <h2>
+                        A little about my <span>journey.</span>
+                    </h2>
                 </div>
 
-                <div class="about-content">
-                    <div class="about-icon">
-                        <i class="fas fa-user-shield"></i>
+
+                <div class="about-layout">
+
+                    <div class="about-copy">
+
+                        <p class="lead">
+                            I am a final-year student in the Cyber Security Department,
+                            Faculty of Artificial Intelligence, Egyptian Russian University.
+                        </p>
+
+                        <p>
+                            My academic journey focuses on cybersecurity, digital forensics,
+                            network security, and technical investigation. I enjoy analyzing
+                            digital artifacts, understanding security incidents, and
+                            documenting findings with accuracy.
+                        </p>
+
+                        <p>
+                            I believe in continuous learning, evidence-based analysis,
+                            and developing practical skills through real technical work.
+                        </p>
+
                     </div>
 
-                    <div class="about-text">
-                        <h3>Who Am I?</h3>
 
-                        <p>
-                            Final-year Cybersecurity student at the Faculty of Artificial
-                            Intelligence, Egyptian Russian University. Interested in
-                            developing a career in Cybersecurity, Network Security, and
-                            Information Technology.
-                        </p>
+                    <div class="academic-card">
 
-                        <p>
-                            Eager to apply academic knowledge and practical training
-                            experience in a professional environment. Possesses strong
-                            analytical thinking, problem-solving, adaptability, and
-                            teamwork skills.
-                        </p>
+                        <span class="card-label">Academic Background</span>
 
-                        <p>
-                            Seeking an entry-level opportunity at Vodafone Egypt to
-                            develop technical expertise and contribute to organizational
-                            success.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
+                        <div class="academic-row">
+                            <span>University</span>
+                            <strong>Egyptian Russian University</strong>
+                        </div>
 
-        <!-- Education Section -->
-        <section class="section alternate" id="education">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">MY ACADEMIC BACKGROUND</p>
-                    <h2>My <span>Education</span></h2>
-                </div>
+                        <div class="academic-row">
+                            <span>Faculty</span>
+                            <strong>Faculty of Artificial Intelligence</strong>
+                        </div>
 
-                <div class="education-card">
-                    <div class="card-icon">
-                        <i class="fas fa-graduation-cap"></i>
+                        <div class="academic-row">
+                            <span>Department</span>
+                            <strong>Cyber Security</strong>
+                        </div>
+
+                        <div class="academic-row">
+                            <span>Field</span>
+                            <strong>Digital Forensics & Cybersecurity</strong>
+                        </div>
+
+                        <div class="academic-row">
+                            <span>Academic Year</span>
+                            <strong>2026–2027</strong>
+                        </div>
+
                     </div>
 
-                    <div>
-                        <h3>Bachelor of Science in Artificial Intelligence</h3>
-                        <h4>Egyptian Russian University (ERU)</h4>
-
-                        <p>Faculty of Artificial Intelligence</p>
-                        <p><strong>Specialization:</strong> Cybersecurity</p>
-                        <p><strong>Expected Graduation:</strong> 2027</p>
-                    </div>
                 </div>
+
             </div>
+
         </section>
 
-        <!-- Experience Section -->
-        <section class="section" id="experience">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">MY PROFESSIONAL JOURNEY</p>
-                    <h2>Internships & <span>Training</span></h2>
-                </div>
-
-                <div class="timeline">
-
-                    <article class="timeline-item">
-                        <div class="timeline-icon">
-                            <i class="fas fa-tower-broadcast"></i>
-                        </div>
-
-                        <div class="timeline-content">
-                            <h3>Communications Department Trainee</h3>
-                            <h4>Suez Canal Authority</h4>
-                            <p>
-                                Gained practical exposure to communication systems,
-                                telecommunications operations, and communication
-                                infrastructure.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="timeline-item">
-                        <div class="timeline-icon">
-                            <i class="fas fa-shield-halved"></i>
-                        </div>
-
-                        <div class="timeline-content">
-                            <h3>Cybersecurity Trainee</h3>
-                            <h4>ICT Hub</h4>
-                            <p>
-                                Completed practical training in network security,
-                                threat analysis, and vulnerability assessment.
-                                Participated in hands-on cybersecurity labs and
-                                attack-defense scenarios.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="timeline-item">
-                        <div class="timeline-icon">
-                            <i class="fas fa-magnifying-glass"></i>
-                        </div>
-
-                        <div class="timeline-content">
-                            <h3>Digital Forensics Trainee</h3>
-                            <h4>Egyptian Society for Political Economy, Statistics and Legislation</h4>
-                            <p>
-                                Completed training in Electronic Criminal Evidence
-                                for Cybercrime and Digital Forensics. Studied digital
-                                evidence acquisition, preservation, documentation,
-                                and forensic investigation methodologies.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="timeline-item">
-                        <div class="timeline-icon">
-                            <i class="fas fa-brain"></i>
-                        </div>
-
-                        <div class="timeline-content">
-                            <h3>AI Training Intern</h3>
-                            <p>
-                                Developed and evaluated machine learning models using
-                                Python. Applied data preprocessing, classification,
-                                and prediction techniques.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="timeline-item">
-                        <div class="timeline-icon">
-                            <i class="fab fa-python"></i>
-                        </div>
-
-                        <div class="timeline-content">
-                            <h3>Python Programming Trainee</h3>
-                            <h4>Huawei Academy</h4>
-                            <p>
-                                Completed practical Python programming training,
-                                including Object-Oriented Programming (OOP)
-                                and problem-solving.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="timeline-item">
-                        <div class="timeline-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-
-                        <div class="timeline-content">
-                            <h3>Team Leader – Electronics Course</h3>
-                            <h4>Huawei Academy</h4>
-                            <p>
-                                Coordinated team activities and supported
-                                collaboration and task management.
-                            </p>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section class="section alternate" id="projects">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">WHAT I'VE WORKED ON</p>
-                    <h2>Technical <span>Projects</span></h2>
-                </div>
-
-                <div class="projects-grid">
-
-                    <article class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-globe"></i>
-                        </div>
-                        <h3>Web Application Security & Network Assessment</h3>
-                        <p>
-                            Conducted web application security testing using
-                            Burp Suite. Performed network scanning and service
-                            enumeration using Nmap.
-                        </p>
-                        <div class="tags">
-                            <span>Burp Suite</span>
-                            <span>Nmap</span>
-                            <span>TryHackMe</span>
-                            <span>PortSwigger</span>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-network-wired"></i>
-                        </div>
-                        <h3>Cisco Networking Projects</h3>
-                        <p>
-                            Designed and simulated network topologies using
-                            Cisco Packet Tracer. Configured routing, switching,
-                            VLANs, IP addressing, and subnetting.
-                        </p>
-                        <div class="tags">
-                            <span>Packet Tracer</span>
-                            <span>Routing</span>
-                            <span>VLANs</span>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-cloud"></i>
-                        </div>
-                        <h3>AWS Cloud Networking</h3>
-                        <p>
-                            Completed practical learning in AWS Cloud Foundations
-                            and Cloud Networking.
-                        </p>
-                        <div class="tags">
-                            <span>AWS</span>
-                            <span>Cloud</span>
-                            <span>Networking</span>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <h3>Machine Learning Classification Project</h3>
-                        <p>
-                            Built classification models using Python.
-                            Performed data preprocessing, model training,
-                            and evaluation.
-                        </p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>Machine Learning</span>
-                            <span>Classification</span>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-hospital"></i>
-                        </div>
-                        <h3>Hospital Management System</h3>
-                        <p>
-                            Developed a database-driven application using
-                            Java and SQL.
-                        </p>
-                        <div class="tags">
-                            <span>Java</span>
-                            <span>SQL</span>
-                            <span>Database</span>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
 
         <!-- Skills Section -->
-        <section class="section" id="skills">
+        <section class="section section-tint" id="skills">
+
             <div class="container">
+
                 <div class="section-heading">
-                    <p class="section-subtitle">MY TECHNICAL EXPERTISE</p>
-                    <h2>Technical <span>Skills</span></h2>
+
+                    <span class="eyebrow">Technical Expertise</span>
+
+                    <h2>
+                        Skills & <span>Technologies.</span>
+                    </h2>
+
+                    <p class="section-intro">
+                        Tools and technologies explored through coursework,
+                        training, and academic practice.
+                    </p>
+
                 </div>
+
 
                 <div class="skills-grid">
 
-                    <div class="skill-card">
-                        <div class="skill-heading">
-                            <i class="fas fa-code"></i>
-                            <h3>Programming Languages</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span>Python</span>
-                            <span>Java</span>
-                            <span>SQL</span>
-                            <span>C++</span>
-                        </div>
-                    </div>
+                    <article class="skill-card">
+                        <span class="skill-number">01</span>
+                        <h3>Programming</h3>
+                        <p>Python, HTML, CSS, JavaScript.</p>
+                    </article>
 
-                    <div class="skill-card">
-                        <div class="skill-heading">
-                            <i class="fas fa-shield-halved"></i>
-                            <h3>Cybersecurity</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span>SOC Fundamentals</span>
-                            <span>Network Security</span>
-                            <span>Web Application Security</span>
-                            <span>Vulnerability Assessment</span>
+
+                    <article class="skill-card">
+                        <span class="skill-number">02</span>
+                        <h3>Digital Forensics</h3>
+                        <p>Autopsy, FTK Imager, ExifTool.</p>
+                    </article>
+
+
+                    <article class="skill-card">
+                        <span class="skill-number">03</span>
+                        <h3>Network Security</h3>
+                        <p>Wireshark, Nmap, Cisco Networking.</p>
+                    </article>
+
+
+                    <article class="skill-card">
+                        <span class="skill-number">04</span>
+                        <h3>Web Security</h3>
+                        <p>Burp Suite, Web Application Security Fundamentals.</p>
+                    </article>
+
+
+                    <article class="skill-card">
+                        <span class="skill-number">05</span>
+                        <h3>Operating Systems</h3>
+                        <p>Linux, Windows, Command Line Fundamentals.</p>
+                    </article>
+
+
+                    <article class="skill-card">
+                        <span class="skill-number">06</span>
+                        <h3>Cloud Computing</h3>
+                        <p>AWS Academy Cloud Foundations & Networking.</p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects Section -->
+        <section class="section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">Selected Work</span>
+
+                    <h2>
+                        Academic <span>Projects.</span>
+                    </h2>
+
+                    <p class="section-intro">
+                        A collection of academic investigations, technical exercises,
+                        and research-based projects.
+                    </p>
+
+                </div>
+
+
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+                    <article class="project-card">
+
+                        <div class="project-top">
                             <span>Digital Forensics</span>
-                            <span>Incident Response Fundamentals</span>
-                            <span>Threat Analysis</span>
+                            <span class="project-mark">01</span>
                         </div>
-                    </div>
 
-                    <div class="skill-card">
-                        <div class="skill-heading">
-                            <i class="fas fa-toolbox"></i>
-                            <h3>Security & Networking Tools</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span>Burp Suite</span>
-                            <span>Wireshark</span>
-                            <span>Nmap</span>
-                            <span>Cisco Packet Tracer</span>
-                            <span>TryHackMe</span>
-                            <span>PortSwigger Web Security Academy</span>
-                        </div>
-                    </div>
+                        <h3>NICE Framework Analysis</h3>
 
-                    <div class="skill-card">
-                        <div class="skill-heading">
-                            <i class="fas fa-cloud"></i>
-                            <h3>Networking & Cloud</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span>TCP/IP Fundamentals</span>
-                            <span>IP Addressing</span>
-                            <span>Subnetting</span>
-                            <span>Routing & Switching</span>
-                            <span>VLAN Configuration</span>
-                            <span>AWS Cloud Foundations</span>
-                            <span>AWS Cloud Networking</span>
-                        </div>
-                    </div>
+                        <p>
+                            Analysis of Digital Forensics work roles, Knowledge,
+                            Skills, Tasks, and cybersecurity workforce competencies.
+                        </p>
 
-                    <div class="skill-card">
-                        <div class="skill-heading">
-                            <i class="fas fa-laptop"></i>
-                            <h3>Operating Systems</h3>
+                        <a
+                            href="https://hagermo342005-lan.github.io/Hager-Mohamed-Portfolio/Activity-1-NICE-Framework/"
+                            class="project-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Explore Activity 01 <span>→</span>
+                        </a>
+
+                    </article>
+
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+
+                        <div class="project-top">
+                            <span>Forensic Examination</span>
+                            <span class="project-mark">02</span>
                         </div>
-                        <div class="skill-tags">
-                            <span>Linux</span>
-                            <span>Windows</span>
+
+                        <h3>Image & Video Analysis</h3>
+
+                        <p>
+                            Practical examination of image and video metadata
+                            using Autopsy and ExifTool, with documented findings.
+                        </p>
+
+                        <a
+                            href="https://hagermo342005-lan.github.io/Hager-Mohamed-Portfolio/Activity-2-Digital-Forensics/"
+                            class="project-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Explore Activity 02 <span>→</span>
+                        </a>
+
+                    </article>
+
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+
+                        <div class="project-top">
+                            <span>Incident Investigation</span>
+                            <span class="project-mark">03</span>
                         </div>
-                    </div>
+
+                        <h3>Digital Billboard Investigation</h3>
+
+                        <p>
+                            Research-based investigation of a reported digital billboard
+                            incident, including evidence identification, preservation
+                            planning, and technical hypotheses.
+                        </p>
+
+                        <a
+                            href="https://hagermo342005-lan.github.io/Hager-Mohamed-Portfolio/Activity-3-Advertisement-Investigation/"
+                            class="project-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Explore Activity 03 <span>→</span>
+                        </a>
+
+                    </article>
 
                 </div>
+
             </div>
+
         </section>
 
-        <!-- Certifications Section -->
-        <section class="section alternate" id="certifications">
+
+        <!-- Training Section -->
+        <section class="section section-tint" id="training">
+
             <div class="container">
+
                 <div class="section-heading">
-                    <p class="section-subtitle">COURSES & ACHIEVEMENTS</p>
-                    <h2>Certifications & <span>Training</span></h2>
-                </div>
 
-                <div class="certifications-grid">
+                    <span class="eyebrow">Continuous Learning</span>
 
-                    <div class="cert-card">
-                        <i class="fas fa-shield-alt"></i>
-                        <h3>Cybersecurity Training</h3>
-                        <p>ICT Hub</p>
-                    </div>
+                    <h2>
+                        Training & <span>Development.</span>
+                    </h2>
 
-                    <div class="cert-card">
-                        <i class="fas fa-fingerprint"></i>
-                        <h3>Digital Forensics & Electronic Criminal Evidence</h3>
-                        <p>Egyptian Society for Political Economy, Statistics and Legislation</p>
-                    </div>
-
-                    <div class="cert-card">
-                        <i class="fas fa-network-wired"></i>
-                        <h3>CCNA Training</h3>
-                        <p>Cisco Networking Academy</p>
-                    </div>
-
-                    <div class="cert-card">
-                        <i class="fas fa-cloud"></i>
-                        <h3>AWS Academy Cloud Foundations</h3>
-                        <p>AWS Academy</p>
-                    </div>
-
-                    <div class="cert-card">
-                        <i class="fas fa-server"></i>
-                        <h3>AWS Academy Cloud Networking</h3>
-                        <p>AWS Academy</p>
-                    </div>
-
-                    <div class="cert-card">
-                        <i class="fab fa-python"></i>
-                        <h3>Python Programming</h3>
-                        <p>Huawei Academy</p>
-                    </div>
-
-                    <div class="cert-card">
-                        <i class="fas fa-tower-broadcast"></i>
-                        <h3>Telecommunications Training</h3>
-                        <p>Communications Department, Suez Canal Authority</p>
-                    </div>
+                    <p class="section-intro">
+                        Selected training programs and academic development activities.
+                    </p>
 
                 </div>
+
+
+                <div class="training-grid">
+
+                    <article class="training-card">
+                        <span>01</span>
+                        <div>
+                            <h3>CCNA Training</h3>
+                            <p>Cisco Networking Academy</p>
+                        </div>
+                    </article>
+
+
+                    <article class="training-card">
+                        <span>02</span>
+                        <div>
+                            <h3>AWS Academy Cloud Foundations</h3>
+                            <p>Amazon Web Services Academy</p>
+                        </div>
+                    </article>
+
+
+                    <article class="training-card">
+                        <span>03</span>
+                        <div>
+                            <h3>AWS Academy Cloud Networking</h3>
+                            <p>Amazon Web Services Academy</p>
+                        </div>
+                    </article>
+
+
+                    <article class="training-card">
+                        <span>04</span>
+                        <div>
+                            <h3>Python Programming</h3>
+                            <p>Huawei Academy</p>
+                        </div>
+                    </article>
+
+
+                    <article class="training-card">
+                        <span>05</span>
+                        <div>
+                            <h3>Cybersecurity Training</h3>
+                            <p>ICT Hub</p>
+                        </div>
+                    </article>
+
+
+                    <article class="training-card">
+                        <span>06</span>
+                        <div>
+                            <h3>Digital Forensics & Electronic Criminal Evidence</h3>
+                            <p>
+                                Egyptian Society for Political Economy,
+                                Statistics and Legislation
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
             </div>
+
         </section>
 
-        <!-- Soft Skills Section -->
-        <section class="section" id="soft-skills">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">PERSONAL STRENGTHS</p>
-                    <h2>Soft <span>Skills</span></h2>
-                </div>
-
-                <div class="soft-skills">
-                    <div><i class="fas fa-users"></i> Leadership</div>
-                    <div><i class="fas fa-people-group"></i> Teamwork</div>
-                    <div><i class="fas fa-comments"></i> Communication</div>
-                    <div><i class="fas fa-lightbulb"></i> Problem Solving</div>
-                    <div><i class="fas fa-brain"></i> Critical Thinking</div>
-                    <div><i class="fas fa-clock"></i> Time Management</div>
-                    <div><i class="fas fa-arrows-rotate"></i> Adaptability</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Languages Section -->
-        <section class="section alternate" id="languages">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">COMMUNICATION</p>
-                    <h2>My <span>Languages</span></h2>
-                </div>
-
-                <div class="languages-grid">
-                    <div class="language-card">
-                        <i class="fas fa-language"></i>
-                        <h3>Arabic</h3>
-                        <p>Native</p>
-                    </div>
-
-                    <div class="language-card">
-                        <i class="fas fa-language"></i>
-                        <h3>English</h3>
-                        <p>Very Good</p>
-                    </div>
-
-                    <div class="language-card">
-                        <i class="fas fa-language"></i>
-                        <h3>Russian</h3>
-                        <p>Good</p>
-                    </div>
-
-                    <div class="language-card">
-                        <i class="fas fa-language"></i>
-                        <h3>German</h3>
-                        <p>Studied</p>
-                    </div>
-                </div>
-            </div>
-        </section>
 
         <!-- Contact Section -->
         <section class="section contact-section" id="contact">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">LET'S CONNECT</p>
-                    <h2>Contact <span>Me</span></h2>
-                </div>
 
-                <p class="contact-description">
-                    Feel free to contact me for internship opportunities,
-                    professional connections, or collaboration.
+            <div class="container contact-inner">
+
+                <span class="eyebrow">Let's Connect</span>
+
+                <h2>
+                    Get in <span>touch.</span>
+                </h2>
+
+                <h3>
+                    Interested in cybersecurity and digital forensics?
+                </h3>
+
+                <p>
+                    I welcome opportunities to learn, collaborate,
+                    and develop my skills in cybersecurity.
                 </p>
 
-                <div class="contact-grid">
 
-                    <a href="mailto:hagermo342005@gmail.com" class="contact-card">
-                        <i class="fas fa-envelope"></i>
-                        <h3>Email</h3>
-                        <p>hagermo342005@gmail.com</p>
+                <div class="contact-actions">
+
+                    <a
+                        href="https://github.com/hagermo342005-lan"
+                        class="btn btn-primary"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        GitHub Profile <span>↗</span>
                     </a>
 
-                    <a href="tel:+201555653746" class="contact-card">
-                        <i class="fas fa-phone"></i>
-                        <h3>Phone</h3>
-                        <p>+20 155 565 3746</p>
-                    </a>
 
-                    <div class="contact-card">
-                        <i class="fas fa-location-dot"></i>
-                        <h3>Location</h3>
-                        <p>Cairo, Egypt</p>
-                    </div>
-
-                    <a href="https://github.com/hagermo342005-lan"
-                       target="_blank" rel="noopener noreferrer"
-                       class="contact-card">
-                        <i class="fab fa-github"></i>
-                        <h3>GitHub</h3>
-                        <p>Visit My Profile</p>
+                    <a
+                        href="https://github.com/hagermo342005-lan/Hager-Mohamed-Portfolio"
+                        class="btn btn-outline"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Portfolio Repository <span>↗</span>
                     </a>
 
                 </div>
 
-                <a href="mailto:hagermo342005@gmail.com" class="btn btn-primary contact-button">
-                    Get In Touch <i class="fas fa-arrow-right"></i>
-                </a>
             </div>
+
         </section>
 
     </main>
 
+
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <a href="#home" class="logo">HAGER<span>.</span></a>
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="#home" class="brand">HM.</a>
 
             <p>
-                Designed & Developed by Hager ElKhamy
+                © <span id="year">2026</span> Hager Mohamed · Cybersecurity Portfolio
             </p>
 
-            <p class="copyright">
-                &copy; <span id="year"></span> Hager ElKhamy. All Rights Reserved.
-            </p>
+            <span>Built with HTML, CSS & JavaScript</span>
+
         </div>
+
     </footer>
 
-    <button id="back-to-top" aria-label="Back to top">
-        <i class="fas fa-arrow-up"></i>
+
+    <!-- Back To Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        ↑
     </button>
 
+
+    <!-- JavaScript -->
     <script src="script.js"></script>
+
 </body>
 </html>
