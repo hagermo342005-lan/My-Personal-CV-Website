@@ -1,135 +1,141 @@
 
-// Get HTML Elements
+// =====================================
+// 1. Get HTML Elements
+// =====================================
 
 const menuToggle = document.getElementById("menuToggle");
-
 const navLinks = document.getElementById("navLinks");
-
 const backToTop = document.getElementById("backToTop");
-
 const year = document.getElementById("year");
 
 
-// ==============================
-// 1. Update Copyright Year
-// ==============================
+// =====================================
+// 2. Update Copyright Year
+// =====================================
 
-year.textContent = new Date().getFullYear();
-
-
-// ==============================
-// 2. Mobile Navigation
-// ==============================
-
-menuToggle.addEventListener("click", () => {
-
-    const isOpen = navLinks.classList.toggle("open");
-
-    menuToggle.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-    );
-
-    menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Close navigation" : "Open navigation"
-    );
-
-});
+if (year) {
+    year.textContent = new Date().getFullYear();
+}
 
 
-// Close menu after clicking a link
+// =====================================
+// 3. Mobile Navigation Menu
+// =====================================
 
-document.querySelectorAll(".nav-link").forEach((link) => {
+if (menuToggle && navLinks) {
 
-    link.addEventListener("click", () => {
+    menuToggle.addEventListener("click", function () {
 
-        navLinks.classList.remove("open");
+        const isOpen = navLinks.classList.toggle("open");
 
         menuToggle.setAttribute(
             "aria-expanded",
-            "false"
+            String(isOpen)
         );
 
         menuToggle.setAttribute(
             "aria-label",
-            "Open navigation"
+            isOpen ? "Close navigation" : "Open navigation"
         );
 
     });
 
-});
 
+    // Close menu when clicking a navigation link
 
-// ==============================
-// 3. Back To Top Button
-// ==============================
+    document.querySelectorAll(".nav-link").forEach(function (link) {
 
-window.addEventListener("scroll", () => {
+        link.addEventListener("click", function () {
 
-    backToTop.classList.toggle(
-        "visible",
-        window.scrollY > 450
-    );
+            navLinks.classList.remove("open");
 
-}, { passive: true });
+            menuToggle.setAttribute("aria-expanded", "false");
 
-
-backToTop.addEventListener("click", () => {
-
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-
-});
-
-
-// ==============================
-// 4. Active Navigation Link
-// ==============================
-
-const sections = document.querySelectorAll(
-    "main section[id]"
-);
-
-const navItems = document.querySelectorAll(
-    ".nav-link"
-);
-
-
-const sectionObserver = new IntersectionObserver(
-    (entries) => {
-
-        entries.forEach((entry) => {
-
-            if (entry.isIntersecting) {
-
-                navItems.forEach((item) => {
-
-                    item.classList.toggle(
-                        "active",
-                        item.getAttribute("href") ===
-                        `#${entry.target.id}`
-                    );
-
-                });
-
-            }
+            menuToggle.setAttribute("aria-label", "Open navigation");
 
         });
 
-    },
+    });
 
-    {
-        rootMargin: "-35% 0px -55% 0px"
-    }
-
-);
+}
 
 
-sections.forEach((section) => {
+// =====================================
+// 4. Back To Top Button
+// =====================================
 
-    sectionObserver.observe(section);
+if (backToTop) {
 
-});
+    window.addEventListener("scroll", function () {
+
+        if (window.scrollY > 450) {
+
+            backToTop.classList.add("visible");
+
+        } else {
+
+            backToTop.classList.remove("visible");
+
+        }
+
+    });
+
+
+    backToTop.addEventListener("click", function () {
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    });
+
+}
+
+
+// =====================================
+// 5. Active Navigation Link
+// =====================================
+
+const sections = document.querySelectorAll("main section[id]");
+const navItems = document.querySelectorAll(".nav-link");
+
+if ("IntersectionObserver" in window) {
+
+    const sectionObserver = new IntersectionObserver(
+
+        function (entries) {
+
+            entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+
+                    navItems.forEach(function (item) {
+
+                        item.classList.toggle(
+                            "active",
+                            item.getAttribute("href") === "#" + entry.target.id
+                        );
+
+                    });
+
+                }
+
+            });
+
+        },
+
+        {
+            rootMargin: "-35% 0px -55% 0px"
+        }
+
+    );
+
+
+    sections.forEach(function (section) {
+
+        sectionObserver.observe(section);
+
+    });
+
+}
