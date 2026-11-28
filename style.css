@@ -1,0 +1,135 @@
+
+:root {
+    --beige: #F3EBDD;
+    --olive: #737B50;
+    --dark: #414735;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--beige);
+    color: var(--dark);
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--olive);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--olive);
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 10%;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--olive);
+}
+
+.hero p {
+    max-width: 600px;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* Button */
+
+.button {
+    display: inline-block;
+    background-color: var(--olive);
+    color: var(--white);
+    padding: 14px 25px;
+    text-decoration: none;
+    margin-top: 25px;
+    border-radius: 5px;
+    width: fit-content;
+}
+
+.button:hover {
+    opacity: 0.85;
+}
+
+/* Sections */
+
+section {
+    padding: 70px 10%;
+}
+
+section h2 {
+    color: var(--olive);
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--olive);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+}
