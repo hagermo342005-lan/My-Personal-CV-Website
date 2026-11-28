@@ -1,76 +1,135 @@
 
-// Mobile Navigation
-const menuToggle = document.getElementById("menu-toggle");
-const navLinks = document.getElementById("nav-links");
+// Get HTML Elements
+
+const menuToggle = document.getElementById("menuToggle");
+
+const navLinks = document.getElementById("navLinks");
+
+const backToTop = document.getElementById("backToTop");
+
+const year = document.getElementById("year");
+
+
+// ==============================
+// 1. Update Copyright Year
+// ==============================
+
+year.textContent = new Date().getFullYear();
+
+
+// ==============================
+// 2. Mobile Navigation
+// ==============================
 
 menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("open");
 
-    const icon = menuToggle.querySelector("i");
+    const isOpen = navLinks.classList.toggle("open");
 
-    if (navLinks.classList.contains("open")) {
-        icon.classList.replace("fa-bars", "fa-xmark");
-    } else {
-        icon.classList.replace("fa-xmark", "fa-bars");
-    }
+    menuToggle.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+    );
+
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+
 });
+
 
 // Close menu after clicking a link
-document.querySelectorAll(".nav-links a").forEach(link => {
+
+document.querySelectorAll(".nav-link").forEach((link) => {
+
     link.addEventListener("click", () => {
+
         navLinks.classList.remove("open");
 
-        const icon = menuToggle.querySelector("i");
-        icon.classList.replace("fa-xmark", "fa-bars");
+        menuToggle.setAttribute(
+            "aria-expanded",
+            "false"
+        );
+
+        menuToggle.setAttribute(
+            "aria-label",
+            "Open navigation"
+        );
+
     });
+
 });
 
-// Dynamic Copyright Year
-document.getElementById("year").textContent =
-    new Date().getFullYear();
 
-// Back to Top Button
-const backToTop = document.getElementById("back-to-top");
+// ==============================
+// 3. Back To Top Button
+// ==============================
 
 window.addEventListener("scroll", () => {
-    if (window.scrollY > 400) {
-        backToTop.classList.add("show");
-    } else {
-        backToTop.classList.remove("show");
-    }
-});
+
+    backToTop.classList.toggle(
+        "visible",
+        window.scrollY > 450
+    );
+
+}, { passive: true });
+
 
 backToTop.addEventListener("click", () => {
+
     window.scrollTo({
         top: 0,
         behavior: "smooth"
     });
+
 });
 
-// Active Navigation Link
-const sections = document.querySelectorAll("main section[id]");
-const navItems = document.querySelectorAll(".nav-links a");
 
-window.addEventListener("scroll", () => {
-    let currentSection = "";
+// ==============================
+// 4. Active Navigation Link
+// ==============================
 
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop - 120;
-        const sectionBottom = sectionTop + section.offsetHeight;
+const sections = document.querySelectorAll(
+    "main section[id]"
+);
 
-        if (
-            window.scrollY >= sectionTop &&
-            window.scrollY < sectionBottom
-        ) {
-            currentSection = section.getAttribute("id");
-        }
-    });
+const navItems = document.querySelectorAll(
+    ".nav-link"
+);
 
-    navItems.forEach(link => {
-        link.classList.remove("active");
 
-        if (link.getAttribute("href") === `#${currentSection}`) {
-            link.classList.add("active");
-        }
-    });
+const sectionObserver = new IntersectionObserver(
+    (entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+
+                navItems.forEach((item) => {
+
+                    item.classList.toggle(
+                        "active",
+                        item.getAttribute("href") ===
+                        `#${entry.target.id}`
+                    );
+
+                });
+
+            }
+
+        });
+
+    },
+
+    {
+        rootMargin: "-35% 0px -55% 0px"
+    }
+
+);
+
+
+sections.forEach((section) => {
+
+    sectionObserver.observe(section);
+
 });
